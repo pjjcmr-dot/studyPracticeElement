@@ -1,13 +1,13 @@
 import LoginBTN from './components/LoginBTN';
+import Placeholder from './components/Placeholder';
 
 function App() {
-  return <LoginBTN />;
+  return (
+    <>
+      <LoginBTN />
+      <Placeholder />
+    </>
+  );
 }
 
 export default App;
-
-
-
-
-
-
