@@ -1,9 +1,13 @@
-function App() {
-  function handleClick() {
-    alert('버튼이 클릭되었습니다!');
-  }
+import LoginBTN from './components/LoginBTN';
 
-  return <button onClick={handleClick}>login</button>;
+function App() {
+  return <LoginBTN />;
 }
 
 export default App;
+
+
+
+
+
+
